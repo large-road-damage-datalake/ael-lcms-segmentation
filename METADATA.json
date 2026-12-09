@@ -4,7 +4,7 @@
     "id": "ael-lcms-segmentation",
     "name": "AEL",
     "short_name": "lcms",
-    "description": "Segmentation packaging of AEL subset LCMS with pixel-level crack masks for top-down pavement imagery.",
+    "description": "LCMS is a subset of the AEL crack detection database with pixel-level crack masks for top-down pavement images from a laser road inspection system in France.",
     "year": 2016,
     "family_name": "AEL",
     "subset_name": "LCMS",
